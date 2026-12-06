@@ -14,7 +14,7 @@
 
 <br>
 
-🇺🇸 [English](#-english) &nbsp;·&nbsp; 🇧🇷 [Português](#-português)
+[English](#english) &nbsp;·&nbsp; [Português](#português)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 🇺🇸 English
+## English
 
 I'm a software engineer with **7+ years** building backend, platform and distributed systems in production. I design services from scratch, modernize legacy platforms and make systems more **reliable, observable and easier to ship**.
 
@@ -99,7 +99,7 @@ Senior Backend, Platform and Software Engineer roles (remote or on-site). The be
 
 ---
 
-## 🇧🇷 Português
+## Português
 
 Sou engenheiro de software com **mais de 7 anos** construindo sistemas backend, de plataforma e distribuídos em produção. Projeto serviços do zero, modernizo plataformas legadas e deixo os sistemas mais **confiáveis, observáveis e fáceis de entregar**.
 
