@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Real-time platform architecture</title>
+  <desc id="d">Generic architecture of the kind of platform I build: field devices and edge gateways send telemetry to a Go backend, which stores data in PostgreSQL/TimescaleDB and Redis and serves REST and WebSocket clients, with CI/CD and observability around it.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0e2a3f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#a78bfa"/>
+    </marker>
+    <style>
+      .box { fill: #111a3a; stroke: url(#accent); stroke-width: 1.6; }
+      .ttl { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; text-anchor: middle; }
+      .sub { font: 500 13px 'Consolas', 'Courier New', monospace; fill: #94a3b8; text-anchor: middle; }
+      .cap { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #64748b; }
+      .flow { stroke: url(#accent); stroke-width: 2; fill: none; stroke-dasharray: 7 7; animation: flow 2.4s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+
+  <text class="cap" x="40" y="38">WHAT I BUILD · real-time, event-driven, observable</text>
+
+  <rect class="box" x="40"  y="95" width="190" height="90" rx="12"/>
+  <text class="ttl" x="135" y="132">Devices &amp; Edge</text><text class="sub" x="135" y="156">telemetry · commands</text>
+
+  <rect class="box" x="300" y="95" width="190" height="90" rx="12"/>
+  <text class="ttl" x="395" y="132">Messaging</text><text class="sub" x="395" y="156">RabbitMQ · WebSockets</text>
+
+  <rect class="box" x="560" y="80" width="200" height="120" rx="12"/>
+  <text class="ttl" x="660" y="125">Go Platform</text><text class="sub" x="660" y="149">REST/OpenAPI · workers</text><text class="sub" x="660" y="170">clean architecture</text>
+
+  <rect class="box" x="830" y="60" width="150" height="70" rx="12"/>
+  <text class="ttl" x="905" y="90">PostgreSQL</text><text class="sub" x="905" y="112">TimescaleDB</text>
+
+  <rect class="box" x="830" y="150" width="150" height="70" rx="12"/>
+  <text class="ttl" x="905" y="180">Redis</text><text class="sub" x="905" y="202">cache · state</text>
+
+  <rect class="box" x="1040" y="95" width="130" height="90" rx="12"/>
+  <text class="ttl" x="1105" y="132">Web &amp; APIs</text><text class="sub" x="1105" y="156">dashboards</text>
+
+  <path class="flow" d="M230 140 H300" marker-end="url(#arrow)"/>
+  <path class="flow" d="M490 140 H560" marker-end="url(#arrow)"/>
+  <path class="flow" d="M760 120 C795 120 795 95 830 95" marker-end="url(#arrow)"/>
+  <path class="flow" d="M760 160 C795 160 795 185 830 185" marker-end="url(#arrow)"/>
+  <path class="flow" d="M980 95 C1010 95 1010 125 1040 125"/>
+  <path class="flow" d="M980 185 C1010 185 1010 155 1040 155" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="245" width="1130" height="34" rx="9" fill="#111a3a" stroke="#334155" stroke-width="1"/>
+  <text class="sub" x="605" y="267" style="font-size:14px">Docker · GitHub Actions CI/CD · integration &amp; race-enabled tests · Prometheus/Grafana observability</text>
+</svg>

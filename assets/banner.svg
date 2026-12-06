@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Daniel Fagundes</title>
+  <desc id="d">Senior Software Engineer. Backend, distributed systems and platform engineering.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#111a3a"/>
+      <stop offset="1" stop-color="#0e2a3f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <style>
+      .name { font: 700 60px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #f8fafc; }
+      .role { font: 600 24px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: url(#accent); }
+      .tags { font: 500 18px 'Consolas', 'Fira Code', 'Courier New', monospace; fill: #94a3b8; }
+      .loc  { font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #64748b; }
+      .link { stroke: url(#accent); stroke-width: 1.6; fill: none; stroke-dasharray: 6 8; opacity: .75; animation: flow 3s linear infinite; }
+      .node { fill: #0b1020; stroke: url(#accent); stroke-width: 2; }
+      .pulse { fill: #38bdf8; animation: pulse 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .cursor { fill: #38bdf8; animation: blink 1s steps(2, start) infinite; }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: .9; } 50% { transform: scale(1.9); opacity: .25; } }
+      @keyframes blink { to { visibility: hidden; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+
+  <!-- distributed system motif -->
+  <g>
+    <path class="link" d="M900 80 L1010 150"/>
+    <path class="link" d="M1010 150 L1120 90"/>
+    <path class="link" d="M1010 150 L960 250"/>
+    <path class="link" d="M1010 150 L1100 230"/>
+    <path class="link" d="M960 250 L1100 230"/>
+    <path class="link" d="M900 80 L840 180"/>
+    <path class="link" d="M840 180 L960 250"/>
+    <g class="node"><circle cx="900" cy="80" r="11"/><circle cx="1010" cy="150" r="16"/><circle cx="1120" cy="90" r="11"/><circle cx="960" cy="250" r="11"/><circle cx="1100" cy="230" r="11"/><circle cx="840" cy="180" r="9"/></g>
+    <circle class="pulse" cx="1010" cy="150" r="6" style="animation-delay:0s"/>
+    <circle class="pulse" cx="900" cy="80" r="4" style="animation-delay:.8s"/>
+    <circle class="pulse" cx="1100" cy="230" r="4" style="animation-delay:1.4s"/>
+    <circle class="pulse" cx="960" cy="250" r="4" style="animation-delay:2s"/>
+  </g>
+
+  <text class="name" x="64" y="130">Daniel Fagundes</text>
+  <text class="role" x="66" y="176">Senior Software Engineer</text>
+  <text class="tags" x="66" y="218">Backend · Distributed Systems · Platform Engineering</text>
+  <rect class="cursor" x="66" y="236" width="12" height="22" rx="2"/>
+  <text class="loc" x="92" y="254">Juiz de Fora, MG · Brasil · Remote-friendly</text>
+</svg>

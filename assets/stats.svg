@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" role="img" aria-label="GitHub stats for DanielPortes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0e2a3f"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <style>
+      .h { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: url(#accent); }
+      .lbl { font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }
+      .val { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; }
+      .lang { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }
+      .pct { font: 500 13px Consolas, 'Courier New', monospace; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect width="800" height="290" rx="18" fill="url(#bg)"/>
+  <text class="h" x="40" y="46">GitHub at a glance</text>
+  <text class="h" x="400" y="46">Top languages (public repos)</text>
+  <line x1="372" y1="30" x2="372" y2="260" stroke="#334155" stroke-width="1"/>
+  <text class="lbl" x="40" y="96">Contributions (12 mo)</text>
+<text class="val" x="330" y="96" text-anchor="end">5,054</text>
+<text class="lbl" x="40" y="140">Public repositories</text>
+<text class="val" x="330" y="140" text-anchor="end">38</text>
+<text class="lbl" x="40" y="184">Stars earned</text>
+<text class="val" x="330" y="184" text-anchor="end">4</text>
+<text class="lbl" x="40" y="228">Followers</text>
+<text class="val" x="330" y="228" text-anchor="end">4</text>
+  <text class="lang" x="400" y="84">C#</text>
+<text class="pct" x="760" y="84" text-anchor="end">81.2%</text>
+<rect x="400" y="92" width="360" height="6" rx="3" fill="#1e293b"/>
+<rect x="400" y="92" width="360" height="6" rx="3" fill="#178600"/>
+<text class="lang" x="400" y="116">Python</text>
+<text class="pct" x="760" y="116" text-anchor="end">8.3%</text>
+<rect x="400" y="124" width="360" height="6" rx="3" fill="#1e293b"/>
+<rect x="400" y="124" width="37" height="6" rx="3" fill="#3572A5"/>
+<text class="lang" x="400" y="148">TypeScript</text>
+<text class="pct" x="760" y="148" text-anchor="end">7.9%</text>
+<rect x="400" y="156" width="360" height="6" rx="3" fill="#1e293b"/>
+<rect x="400" y="156" width="35" height="6" rx="3" fill="#3178c6"/>
+<text class="lang" x="400" y="180">C++</text>
+<text class="pct" x="760" y="180" text-anchor="end">0.6%</text>
+<rect x="400" y="188" width="360" height="6" rx="3" fill="#1e293b"/>
+<rect x="400" y="188" width="6" height="6" rx="3" fill="#f34b7d"/>
+<text class="lang" x="400" y="212">Java</text>
+<text class="pct" x="760" y="212" text-anchor="end">0.5%</text>
+<rect x="400" y="220" width="360" height="6" rx="3" fill="#1e293b"/>
+<rect x="400" y="220" width="6" height="6" rx="3" fill="#64748b"/>
+<text class="lang" x="400" y="244">JavaScript</text>
+<text class="pct" x="760" y="244" text-anchor="end">0.5%</text>
+<rect x="400" y="252" width="360" height="6" rx="3" fill="#1e293b"/>
+<rect x="400" y="252" width="6" height="6" rx="3" fill="#f1e05a"/>
+</svg>

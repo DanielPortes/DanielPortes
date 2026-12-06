@@ -1,14 +1,30 @@
 <div align="center">
 
-# Daniel Fagundes
+<img src="assets/banner.svg" alt="Daniel Fagundes — Senior Software Engineer. Backend, distributed systems and platform engineering." width="100%">
 
-**Senior Software Engineer · Backend, Distributed Systems & Platform Engineering**
+<br>
 
-Go · Python · C# · TypeScript · PostgreSQL/TimescaleDB · Redis · Docker · CI/CD · Observability · Applied AI
+<a href="https://www.linkedin.com/in/danielfportes/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-danielfportes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-Senior%20Backend%20%2F%20Platform-22c55e?style=for-the-badge">
+<img alt="Location" src="https://img.shields.io/badge/Juiz%20de%20Fora-MG%2C%20Brasil-64748b?style=for-the-badge&logo=googlemaps&logoColor=white">
 
-📍 Juiz de Fora, MG, Brasil &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/danielfportes/)
+<br><br>
 
-🇧🇷 [Português](#-português) &nbsp;|&nbsp; 🇺🇸 [English](#-english)
+<a href="https://github.com/DanielPortes">
+  <img alt="Typing: what I do" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+real-time+backends+in+Go;Distributed+systems+%C2%B7+event-driven+architectures;Observability%2C+CI%2FCD+and+production+reliability;Applied+AI+when+it+truly+helps">
+</a>
+
+<br>
+
+🇺🇸 [English](#-english) &nbsp;·&nbsp; 🇧🇷 [Português](#-português)
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img alt="Tech stack" src="https://skillicons.dev/icons?i=go,py,cs,dotnet,ts,react,postgres,redis,rabbitmq,docker,githubactions,prometheus,grafana,pytorch,linux,git&perline=8">
 
 </div>
 
@@ -16,64 +32,98 @@ Go · Python · C# · TypeScript · PostgreSQL/TimescaleDB · Redis · Docker ·
 
 ## 🇺🇸 English
 
-I'm a software engineer with 7+ years of experience building backend, platform and distributed systems in production. I design services from scratch, modernize legacy platforms and make systems more reliable, observable and easier to ship.
+I'm a software engineer with **7+ years** building backend, platform and distributed systems in production. I design services from scratch, modernize legacy platforms and make systems more **reliable, observable and easier to ship**.
 
-Currently **Tech Lead (Backend & Platform) at TEC.SCI**, where I led the migration of a legacy Python backend to a Go platform that runs real-time operations for large distributed fleets. I'm also finishing an applied machine learning undergraduate thesis on time-series forecasting at UFJF.
+Today I'm **Tech Lead (Backend & Platform) at TEC.SCI**, where I led the migration of a legacy Python backend to a Go platform that runs real-time operations for large distributed fleets. I'm also finishing an applied machine learning undergraduate thesis on time-series forecasting at UFJF.
 
-### What I work with
+<div align="center">
+<img src="assets/architecture.svg" alt="Generic architecture of the real-time platforms I build: devices and edge, messaging, Go platform, PostgreSQL/TimescaleDB and Redis, web and APIs." width="100%">
+</div>
 
-| Area | Tools and practices |
+### 🧰 What I work with
+
+| | |
 |---|---|
-| **Backend & distributed systems** | Go, Python, C#/.NET, TypeScript, REST/OpenAPI, WebSockets, RabbitMQ, event-driven architectures |
-| **Data** | PostgreSQL, TimescaleDB, Redis, indexing, retention/compression policies, cursor pagination |
-| **Platform & delivery** | Docker, GitHub Actions CI/CD, integration and race-enabled tests, Prometheus/Grafana, edge and cloud deployments |
-| **Applied AI/ML** | Time-series forecasting, simulation and optimization, MLOps (PyTorch, MLflow, Prefect, Optuna) |
+| ⚙️ **Backend & distributed systems** | Go, Python, C#/.NET, TypeScript · REST/OpenAPI, WebSockets, RabbitMQ · event-driven architectures |
+| 🗄️ **Data** | PostgreSQL, TimescaleDB, Redis · indexing, retention/compression policies, cursor pagination |
+| 🚀 **Platform & delivery** | Docker · GitHub Actions CI/CD · integration and race-enabled tests · Prometheus/Grafana · edge and cloud deployments |
+| 🧠 **Applied AI/ML** | Time-series forecasting, simulation and optimization · MLOps with PyTorch, MLflow, Prefect, Optuna |
 
-### Selected public projects
+### 📊 GitHub at a glance
 
-| Project | What it is |
-|---|---|
-| [**TCC**](https://github.com/DanielPortes/TCC) | Hourly PM2.5 forecasting with direct/recursive LSTM, Seq2Seq + attention and XGBoost, using a leakage-safe, reproducible protocol (walk-forward HPO, block bootstrap, Diebold-Mariano tests). |
-| [**LFA-web**](https://github.com/DanielPortes/LFA-web) | Interactive study platform for Formal Languages and Automata ([live demo](https://danielportes.github.io/LFA-web/)). React, TypeScript, Vite, Docker and CI/CD. |
-| [**Computacao_Evolucionista**](https://github.com/DanielPortes/Computacao_Evolucionista) | Evolutionary computation toolkit: GA/ES/DE/PSO/ABC on CEC2017, TSP with GA vs ACO, and evolutionary HPO. Packaged with `uv`, `ruff`, `mypy` and `pytest`. |
-| [**DoaJF**](https://github.com/DanielPortes/doajf-app) | Donation management app for the Juiz de Fora city hall ([live](https://doajf-app.vercel.app)). React, Supabase and Tailwind. |
-| [**TCC-RELATORIO**](https://github.com/DanielPortes/TCC-RELATORIO) | LaTeX (abnTeX2) thesis template for UFJF Computer Science, with automated PDF releases. |
+<div align="center">
+<img src="assets/stats.svg" alt="GitHub stats and top languages" width="100%">
+</div>
+
+### 📌 Selected public projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/DanielPortes/TCC">🌫️ TCC — PM2.5 forecasting</a></h4>
+      Direct/recursive LSTM, Seq2Seq + attention and XGBoost on a leakage-safe, reproducible protocol: walk-forward HPO, block bootstrap and Diebold-Mariano tests.<br><br>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white"> <img alt="Optuna" src="https://img.shields.io/badge/Optuna-1f6feb">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/DanielPortes/LFA-web">🤖 LFA-web — Automata study platform</a></h4>
+      Interactive trail, exercises, automata simulator and grammar tools. Docker image on GHCR and CI/CD to GitHub Pages. <a href="https://danielportes.github.io/LFA-web/">Live demo</a>.<br><br>
+      <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white"> <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/DanielPortes/Computacao_Evolucionista">🧬 Computacao_Evolucionista</a></h4>
+      GA/ES/DE/PSO/ABC on CEC2017, TSP with GA vs ACO and evolutionary HPO, packaged with <code>uv</code>, <code>ruff</code>, <code>mypy</code> and <code>pytest</code>.<br><br>
+      <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white"> <img alt="uv" src="https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white"> <img alt="Tests" src="https://img.shields.io/badge/ruff%20%C2%B7%20mypy%20%C2%B7%20pytest-334155">
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/DanielPortes/doajf-app">🧺 DoaJF — Donation management</a></h4>
+      Donor form and social-agent dashboard for the Juiz de Fora city hall, built for a UFJF HCI course. <a href="https://doajf-app.vercel.app">Live</a>.<br><br>
+      <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white"> <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white">
+    </td>
+  </tr>
+</table>
 
 Most of my professional work lives in private repositories. Happy to talk about it in an interview.
 
-### Open to
+### 🤝 Open to
 
-Senior Backend, Platform and Software Engineer roles (remote or on-site). Reach me on [LinkedIn](https://www.linkedin.com/in/danielfportes/).
+Senior Backend, Platform and Software Engineer roles (remote or on-site). The best way to reach me is [LinkedIn](https://www.linkedin.com/in/danielfportes/).
 
 ---
 
 ## 🇧🇷 Português
 
-Sou engenheiro de software com mais de 7 anos de experiência construindo sistemas backend, de plataforma e distribuídos em produção. Projeto serviços do zero, modernizo plataformas legadas e deixo os sistemas mais confiáveis, observáveis e fáceis de entregar.
+Sou engenheiro de software com **mais de 7 anos** construindo sistemas backend, de plataforma e distribuídos em produção. Projeto serviços do zero, modernizo plataformas legadas e deixo os sistemas mais **confiáveis, observáveis e fáceis de entregar**.
 
 Hoje sou **Tech Lead (Backend e Plataforma) na TEC.SCI**, onde liderei a migração de um backend legado em Python para uma plataforma em Go que sustenta a operação em tempo real de grandes frotas distribuídas. Também concluo um TCC de machine learning aplicado, sobre previsão de séries temporais, na UFJF.
 
-### Com o que eu trabalho
+### 🧰 Com o que eu trabalho
 
-| Área | Ferramentas e práticas |
+| | |
 |---|---|
-| **Backend e sistemas distribuídos** | Go, Python, C#/.NET, TypeScript, REST/OpenAPI, WebSockets, RabbitMQ, arquiteturas orientadas a eventos |
-| **Dados** | PostgreSQL, TimescaleDB, Redis, indexação, políticas de retenção e compressão, paginação por cursor |
-| **Plataforma e entrega** | Docker, CI/CD com GitHub Actions, testes de integração e com detecção de race, Prometheus/Grafana, deploys em edge e nuvem |
-| **IA/ML aplicados** | Previsão de séries temporais, simulação e otimização, MLOps (PyTorch, MLflow, Prefect, Optuna) |
+| ⚙️ **Backend e sistemas distribuídos** | Go, Python, C#/.NET, TypeScript · REST/OpenAPI, WebSockets, RabbitMQ · arquiteturas orientadas a eventos |
+| 🗄️ **Dados** | PostgreSQL, TimescaleDB, Redis · indexação, políticas de retenção e compressão, paginação por cursor |
+| 🚀 **Plataforma e entrega** | Docker · CI/CD com GitHub Actions · testes de integração e com detecção de race · Prometheus/Grafana · deploys em edge e nuvem |
+| 🧠 **IA/ML aplicados** | Previsão de séries temporais, simulação e otimização · MLOps com PyTorch, MLflow, Prefect, Optuna |
 
-### Projetos públicos selecionados
+### 📌 Projetos públicos selecionados
 
 | Projeto | O que é |
 |---|---|
-| [**TCC**](https://github.com/DanielPortes/TCC) | Previsão horária de PM2,5 com LSTM direta e recursiva, Seq2Seq com atenção e XGBoost, em um protocolo reprodutível e sem vazamento de dados (HPO walk-forward, bootstrap em blocos, teste de Diebold-Mariano). |
-| [**LFA-web**](https://github.com/DanielPortes/LFA-web) | Plataforma de estudo interativa de Linguagens Formais e Autômatos ([demo](https://danielportes.github.io/LFA-web/)). React, TypeScript, Vite, Docker e CI/CD. |
-| [**Computacao_Evolucionista**](https://github.com/DanielPortes/Computacao_Evolucionista) | Exercícios de computação evolucionista: GA/ES/DE/PSO/ABC no CEC2017, TSP com GA vs ACO e HPO evolutivo. Empacotado com `uv`, `ruff`, `mypy` e `pytest`. |
-| [**DoaJF**](https://github.com/DanielPortes/doajf-app) | Aplicativo de gerenciamento de doações para a Prefeitura de Juiz de Fora ([online](https://doajf-app.vercel.app)). React, Supabase e Tailwind. |
-| [**TCC-RELATORIO**](https://github.com/DanielPortes/TCC-RELATORIO) | Modelo LaTeX (abnTeX2) de TCC para Ciência da Computação da UFJF, com releases automáticos do PDF. |
+| [🌫️ **TCC**](https://github.com/DanielPortes/TCC) | Previsão horária de PM2,5 com LSTM direta e recursiva, Seq2Seq com atenção e XGBoost, em um protocolo reprodutível e sem vazamento de dados. |
+| [🤖 **LFA-web**](https://github.com/DanielPortes/LFA-web) | Plataforma interativa de estudo de Linguagens Formais e Autômatos ([demo](https://danielportes.github.io/LFA-web/)). |
+| [🧬 **Computacao_Evolucionista**](https://github.com/DanielPortes/Computacao_Evolucionista) | GA/ES/DE/PSO/ABC no CEC2017, TSP com GA vs ACO e HPO evolutivo. |
+| [🧺 **DoaJF**](https://github.com/DanielPortes/doajf-app) | Gerenciamento de doações para a Prefeitura de Juiz de Fora ([online](https://doajf-app.vercel.app)). |
 
 A maior parte do meu trabalho profissional está em repositórios privados. Fico à vontade para conversar sobre ele em uma entrevista.
 
-### Aberto a
+### 🤝 Aberto a
 
 Oportunidades como Engenheiro de Software Sênior em Backend e Plataforma (remoto ou presencial). Fale comigo no [LinkedIn](https://www.linkedin.com/in/danielfportes/).
+
+<br>
+
+<div align="center">
+<sub>Stats updated daily by a <a href="https://github.com/DanielPortes/DanielPortes/actions/workflows/stats.yml">GitHub Action</a> · Atualizado diariamente por uma GitHub Action</sub>
+</div>
