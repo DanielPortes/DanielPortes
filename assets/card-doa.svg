@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="178" viewBox="0 0 590 178" role="img" aria-label="DoaJF: Donation management for the Juiz de Fora city hall, live in production.">
+  <rect x=".5" y=".5" width="589" height="177" rx="14" fill="#100e0c" stroke="#2a2723"/>
+  <rect x="0" y="28" width="4" height="48" rx="2" fill="#ff5a36"/>
+  <text x="36" y="46" style="font:500 13px Consolas,'Courier New',monospace;fill:#ff5a36;letter-spacing:2px">04</text>
+  <text x="36" y="84" style="font:400 28px Georgia,'Times New Roman',serif;fill:#f5f1e8;letter-spacing:-.3px">DoaJF</text>
+  <text x="36" y="110" style="font:400 15px 'Segoe UI',Arial,sans-serif;fill:#a8a29e">Donation management for the Juiz de Fora city hall, live in production.</text>
+  <rect x="36.5" y="124.5" width="64" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="68.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">React</text><rect x="110.5" y="124.5" width="88" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="154.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">Supabase</text><rect x="208.5" y="124.5" width="88" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="252.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">Tailwind</text>
+  <path d="M538 40 L554 24 M540 24 H554 V38" fill="none" stroke="#ffb08f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

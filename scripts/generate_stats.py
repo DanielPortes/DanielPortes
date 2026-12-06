@@ -16,7 +16,8 @@ EXCLUDE_REPOS = {"MyGwentGame"}  # game project: keeps the language card focused
 EXCLUDE_LANGS = {"Jupyter Notebook", "HTML", "CSS", "TeX", "BibTeX Style", "Makefile", "Dockerfile"}  # notebooks/markup distort the ranking
 OUT = Path(__file__).resolve().parent.parent / "assets" / "stats.svg"
 
-LANG_COLORS = {
+RANK_COLORS = ["#ff5a36", "#ff7a59", "#ff9a7c", "#ffb08f", "#c9a08c", "#8a7f74"]  # warm palette, ranked
+_UNUSED_LANG_COLORS = {
     "Python": "#3572A5", "Go": "#00ADD8", "TypeScript": "#3178c6", "JavaScript": "#f1e05a",
     "C#": "#178600", "C": "#8a8a8a", "C++": "#f34b7d", "HTML": "#e34c26", "CSS": "#663399",
     "Jupyter Notebook": "#DA5B0B", "TeX": "#3D6117", "Rust": "#dea584", "Shell": "#89e051",
@@ -80,7 +81,7 @@ def main():
         y = 84 + i * 32
         pct = size / total * 100
         width = max(6, 360 * size / top[0][1])
-        color = LANG_COLORS.get(lang, "#8a847a")
+        color = RANK_COLORS[min(i, len(RANK_COLORS) - 1)]
         bars.append(f'<text class="lang" x="400" y="{y}">{escape(lang)}</text>')
         bars.append(f'<text class="pct" x="760" y="{y}" text-anchor="end">{pct:.1f}%</text>')
         bars.append(f'<rect x="400" y="{y + 8}" width="360" height="6" rx="3" fill="#2a2723"/>')
@@ -99,8 +100,8 @@ def main():
     </style>
   </defs>
   <rect width="800" height="290" rx="18" fill="url(#bg)"/>
-  <text class="h" x="40" y="46">GitHub at a glance</text>
-  <text class="h" x="400" y="46">Top languages (public repos)</text>
+  <text class="h" x="40" y="46">Numbers</text>
+  <text class="h" x="400" y="46">Languages · public repos</text>
   <line x1="372" y1="30" x2="372" y2="260" stroke="#3a352e" stroke-width="1"/>
   {chr(10).join(rows)}
   {chr(10).join(bars)}

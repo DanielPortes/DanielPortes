@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="178" viewBox="0 0 590 178" role="img" aria-label="Evolutionary computation: GA, DE, PSO and ACO on CEC2017 and TSP, with evolutionary HPO.">
+  <rect x=".5" y=".5" width="589" height="177" rx="14" fill="#100e0c" stroke="#2a2723"/>
+  <rect x="0" y="28" width="4" height="48" rx="2" fill="#ff5a36"/>
+  <text x="36" y="46" style="font:500 13px Consolas,'Courier New',monospace;fill:#ff5a36;letter-spacing:2px">03</text>
+  <text x="36" y="84" style="font:400 28px Georgia,'Times New Roman',serif;fill:#f5f1e8;letter-spacing:-.3px">Evolutionary computation</text>
+  <text x="36" y="110" style="font:400 15px 'Segoe UI',Arial,sans-serif;fill:#a8a29e">GA, DE, PSO and ACO on CEC2017 and TSP, with evolutionary HPO.</text>
+  <rect x="36.5" y="124.5" width="72" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="72.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">Python</text><rect x="118.5" y="124.5" width="40" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="138.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">uv</text><rect x="168.5" y="124.5" width="72" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="204.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">pytest</text>
+  <path d="M538 40 L554 24 M540 24 H554 V38" fill="none" stroke="#ffb08f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

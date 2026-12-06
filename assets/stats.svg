@@ -11,11 +11,11 @@
     </style>
   </defs>
   <rect width="800" height="290" rx="18" fill="url(#bg)"/>
-  <text class="h" x="40" y="46">GitHub at a glance</text>
-  <text class="h" x="400" y="46">Top languages (public repos)</text>
+  <text class="h" x="40" y="46">Numbers</text>
+  <text class="h" x="400" y="46">Languages · public repos</text>
   <line x1="372" y1="30" x2="372" y2="260" stroke="#3a352e" stroke-width="1"/>
   <text class="lbl" x="40" y="96">Contributions (12 mo)</text>
-<text class="val" x="330" y="96" text-anchor="end">5,055</text>
+<text class="val" x="330" y="96" text-anchor="end">5,057</text>
 <text class="lbl" x="40" y="140">Public repositories</text>
 <text class="val" x="330" y="140" text-anchor="end">38</text>
 <text class="lbl" x="40" y="184">Stars earned</text>
@@ -25,25 +25,25 @@
   <text class="lang" x="400" y="84">C#</text>
 <text class="pct" x="760" y="84" text-anchor="end">81.2%</text>
 <rect x="400" y="92" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="92" width="360" height="6" rx="3" fill="#178600"/>
+<rect x="400" y="92" width="360" height="6" rx="3" fill="#ff5a36"/>
 <text class="lang" x="400" y="116">Python</text>
 <text class="pct" x="760" y="116" text-anchor="end">8.3%</text>
 <rect x="400" y="124" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="124" width="37" height="6" rx="3" fill="#3572A5"/>
+<rect x="400" y="124" width="37" height="6" rx="3" fill="#ff7a59"/>
 <text class="lang" x="400" y="148">TypeScript</text>
 <text class="pct" x="760" y="148" text-anchor="end">7.9%</text>
 <rect x="400" y="156" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="156" width="35" height="6" rx="3" fill="#3178c6"/>
+<rect x="400" y="156" width="35" height="6" rx="3" fill="#ff9a7c"/>
 <text class="lang" x="400" y="180">C++</text>
 <text class="pct" x="760" y="180" text-anchor="end">0.6%</text>
 <rect x="400" y="188" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="188" width="6" height="6" rx="3" fill="#f34b7d"/>
+<rect x="400" y="188" width="6" height="6" rx="3" fill="#ffb08f"/>
 <text class="lang" x="400" y="212">Java</text>
 <text class="pct" x="760" y="212" text-anchor="end">0.5%</text>
 <rect x="400" y="220" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="220" width="6" height="6" rx="3" fill="#8a847a"/>
+<rect x="400" y="220" width="6" height="6" rx="3" fill="#c9a08c"/>
 <text class="lang" x="400" y="244">JavaScript</text>
 <text class="pct" x="760" y="244" text-anchor="end">0.5%</text>
 <rect x="400" y="252" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="252" width="6" height="6" rx="3" fill="#f1e05a"/>
+<rect x="400" y="252" width="6" height="6" rx="3" fill="#8a7f74"/>
 </svg>
