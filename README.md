@@ -1,18 +1,16 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Daniel Fagundes — Senior Software Engineer. Backend, distributed systems and platform engineering." width="100%">
+<img src="assets/banner.svg" alt="Daniel Fagundes, Senior Software Engineer. Generative artwork inspired by Vera Molnár: a grid of squares moves from disorder to order." width="100%">
 
 <br>
 
-<a href="https://www.linkedin.com/in/danielfportes/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-danielfportes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-Senior%20Backend%20%2F%20Platform-22c55e?style=for-the-badge">
-<img alt="Location" src="https://img.shields.io/badge/Juiz%20de%20Fora-MG%2C%20Brasil-64748b?style=for-the-badge&logo=googlemaps&logoColor=white">
+<a href="https://www.linkedin.com/in/danielfportes/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-danielfportes-ff5a36?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0f"></a>
+<img alt="Open to work" src="https://img.shields.io/badge/open%20to-senior%20backend%20%2F%20platform-f5f1e8?style=for-the-badge&labelColor=0a0a0f">
+<img alt="Location" src="https://img.shields.io/badge/Juiz%20de%20Fora-MG%2C%20Brasil-a8a29e?style=for-the-badge&labelColor=0a0a0f">
 
 <br><br>
 
-<a href="https://github.com/DanielPortes">
-  <img alt="Typing: what I do" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+real-time+backends+in+Go;Distributed+systems+%C2%B7+event-driven+architectures;Observability%2C+CI%2FCD+and+production+reliability;Applied+AI+when+it+truly+helps">
-</a>
+<img src="assets/terminal.svg" alt="Animated terminal: whoami, stack, recent highlights and availability." width="100%">
 
 <br>
 
@@ -24,7 +22,7 @@
 
 <div align="center">
 
-<img alt="Tech stack" src="https://skillicons.dev/icons?i=go,py,cs,dotnet,ts,react,postgres,redis,rabbitmq,docker,githubactions,prometheus,grafana,pytorch,linux,git&perline=8">
+<img alt="Tech stack" src="https://skillicons.dev/icons?theme=dark&i=go,py,cs,dotnet,ts,react,postgres,redis,rabbitmq,docker,githubactions,prometheus,grafana,pytorch,linux,git&perline=8">
 
 </div>
 
@@ -55,6 +53,15 @@ Today I'm **Tech Lead (Backend & Platform) at TEC.SCI**, where I led the migrati
 <img src="assets/stats.svg" alt="GitHub stats and top languages" width="100%">
 </div>
 
+### 🐍 Contribution graph
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanielPortes/DanielPortes/output/snake-dark.svg">
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/output/snake.svg" width="100%">
+</picture>
+</div>
+
 ### 📌 Selected public projects
 
 <table>
@@ -62,24 +69,24 @@ Today I'm **Tech Lead (Backend & Platform) at TEC.SCI**, where I led the migrati
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DanielPortes/TCC">🌫️ TCC — PM2.5 forecasting</a></h4>
       Direct/recursive LSTM, Seq2Seq + attention and XGBoost on a leakage-safe, reproducible protocol: walk-forward HPO, block bootstrap and Diebold-Mariano tests.<br><br>
-      <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white"> <img alt="Optuna" src="https://img.shields.io/badge/Optuna-1f6feb">
+      <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white&style=flat-square"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white&style=flat-square"> <img alt="Optuna" src="https://img.shields.io/badge/Optuna-1f6feb?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DanielPortes/LFA-web">🤖 LFA-web — Automata study platform</a></h4>
       Interactive trail, exercises, automata simulator and grammar tools. Docker image on GHCR and CI/CD to GitHub Pages. <a href="https://danielportes.github.io/LFA-web/">Live demo</a>.<br><br>
-      <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white"> <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
+      <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB&style=flat-square"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white&style=flat-square"> <img alt="Vite" src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white&style=flat-square"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DanielPortes/Computacao_Evolucionista">🧬 Computacao_Evolucionista</a></h4>
       GA/ES/DE/PSO/ABC on CEC2017, TSP with GA vs ACO and evolutionary HPO, packaged with <code>uv</code>, <code>ruff</code>, <code>mypy</code> and <code>pytest</code>.<br><br>
-      <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white"> <img alt="uv" src="https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white"> <img alt="Tests" src="https://img.shields.io/badge/ruff%20%C2%B7%20mypy%20%C2%B7%20pytest-334155">
+      <img alt="Python" src="https://img.shields.io/badge/Python-3572A5?logo=python&logoColor=white&style=flat-square"> <img alt="uv" src="https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white&style=flat-square"> <img alt="Tests" src="https://img.shields.io/badge/ruff%20%C2%B7%20mypy%20%C2%B7%20pytest-334155?style=flat-square">
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/DanielPortes/doajf-app">🧺 DoaJF — Donation management</a></h4>
       Donor form and social-agent dashboard for the Juiz de Fora city hall, built for a UFJF HCI course. <a href="https://doajf-app.vercel.app">Live</a>.<br><br>
-      <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white"> <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white">
+      <img alt="React" src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61DAFB&style=flat-square"> <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white&style=flat-square"> <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square">
     </td>
   </tr>
 </table>

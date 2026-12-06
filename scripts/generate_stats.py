@@ -80,28 +80,28 @@ def main():
         y = 84 + i * 32
         pct = size / total * 100
         width = max(6, 360 * size / top[0][1])
-        color = LANG_COLORS.get(lang, "#64748b")
+        color = LANG_COLORS.get(lang, "#8a847a")
         bars.append(f'<text class="lang" x="400" y="{y}">{escape(lang)}</text>')
         bars.append(f'<text class="pct" x="760" y="{y}" text-anchor="end">{pct:.1f}%</text>')
-        bars.append(f'<rect x="400" y="{y + 8}" width="360" height="6" rx="3" fill="#1e293b"/>')
+        bars.append(f'<rect x="400" y="{y + 8}" width="360" height="6" rx="3" fill="#2a2723"/>')
         bars.append(f'<rect x="400" y="{y + 8}" width="{width:.0f}" height="6" rx="3" fill="{color}"/>')
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" role="img" aria-label="GitHub stats for {USER}">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0e2a3f"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0f"/><stop offset="1" stop-color="#14110f"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5a36"/><stop offset="1" stop-color="#ffb08f"/></linearGradient>
     <style>
       .h {{ font: 700 18px 'Segoe UI', Arial, sans-serif; fill: url(#accent); }}
-      .lbl {{ font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #94a3b8; }}
-      .val {{ font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; }}
-      .lang {{ font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #e2e8f0; }}
-      .pct {{ font: 500 13px Consolas, 'Courier New', monospace; fill: #94a3b8; }}
+      .lbl {{ font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #a8a29e; }}
+      .val {{ font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #f5f1e8; }}
+      .lang {{ font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #e8e4dc; }}
+      .pct {{ font: 500 13px Consolas, 'Courier New', monospace; fill: #a8a29e; }}
     </style>
   </defs>
   <rect width="800" height="290" rx="18" fill="url(#bg)"/>
   <text class="h" x="40" y="46">GitHub at a glance</text>
   <text class="h" x="400" y="46">Top languages (public repos)</text>
-  <line x1="372" y1="30" x2="372" y2="260" stroke="#334155" stroke-width="1"/>
+  <line x1="372" y1="30" x2="372" y2="260" stroke="#3a352e" stroke-width="1"/>
   {chr(10).join(rows)}
   {chr(10).join(bars)}
 </svg>

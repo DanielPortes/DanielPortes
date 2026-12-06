@@ -3,19 +3,19 @@
   <desc id="d">Generic architecture of the kind of platform I build: field devices and edge gateways send telemetry to a Go backend, which stores data in PostgreSQL/TimescaleDB and Redis and serves REST and WebSocket clients, with CI/CD and observability around it.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0e2a3f"/>
+      <stop offset="0" stop-color="#0a0a0f"/><stop offset="1" stop-color="#14110f"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/>
+      <stop offset="0" stop-color="#ff5a36"/><stop offset="1" stop-color="#ffb08f"/>
     </linearGradient>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0 0L10 5L0 10z" fill="#a78bfa"/>
+      <path d="M0 0L10 5L0 10z" fill="#ffb08f"/>
     </marker>
     <style>
-      .box { fill: #111a3a; stroke: url(#accent); stroke-width: 1.6; }
-      .ttl { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #f1f5f9; text-anchor: middle; }
-      .sub { font: 500 13px 'Consolas', 'Courier New', monospace; fill: #94a3b8; text-anchor: middle; }
-      .cap { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #64748b; }
+      .box { fill: #15130f; stroke: url(#accent); stroke-width: 1.6; }
+      .ttl { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #f5f1e8; text-anchor: middle; }
+      .sub { font: 500 13px 'Consolas', 'Courier New', monospace; fill: #a8a29e; text-anchor: middle; }
+      .cap { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #8a847a; }
       .flow { stroke: url(#accent); stroke-width: 2; fill: none; stroke-dasharray: 7 7; animation: flow 2.4s linear infinite; }
       @keyframes flow { to { stroke-dashoffset: -28; } }
     </style>
@@ -49,6 +49,6 @@
   <path class="flow" d="M980 95 C1010 95 1010 125 1040 125"/>
   <path class="flow" d="M980 185 C1010 185 1010 155 1040 155" marker-end="url(#arrow)"/>
 
-  <rect x="40" y="245" width="1130" height="34" rx="9" fill="#111a3a" stroke="#334155" stroke-width="1"/>
+  <rect x="40" y="245" width="1130" height="34" rx="9" fill="#15130f" stroke="#3a352e" stroke-width="1"/>
   <text class="sub" x="605" y="267" style="font-size:14px">Docker · GitHub Actions CI/CD · integration &amp; race-enabled tests · Prometheus/Grafana observability</text>
 </svg>
