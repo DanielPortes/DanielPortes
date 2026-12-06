@@ -26,7 +26,7 @@ Tech Lead at TEC.SCI, leading a Go platform for real-time fleet operations.
 <br>
 
 <img src="assets/h-build.svg" alt="02 How I build" width="100%">
-<img src="assets/architecture.svg" alt="Real-time platform architecture: devices and edge, messaging, Go platform, PostgreSQL/TimescaleDB and Redis, web and APIs." width="100%">
+<img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/architecture.svg" alt="Real-time platform architecture: devices and edge, messaging, Go platform, PostgreSQL/TimescaleDB and Redis, web and APIs." width="100%">
 
 <br>
 
@@ -34,12 +34,12 @@ Tech Lead at TEC.SCI, leading a Go platform for real-time fleet operations.
 
 <table>
   <tr>
-    <td><a href="https://github.com/DanielPortes/TCC"><img src="assets/card-tcc.svg" alt="PM2.5 forecasting" width="100%"></a></td>
-    <td><a href="https://danielportes.github.io/LFA-web/"><img src="assets/card-lfa.svg" alt="Automata study platform" width="100%"></a></td>
+    <td><a href="https://github.com/DanielPortes/TCC"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-tcc.svg" alt="PM2.5 forecasting" width="100%"></a></td>
+    <td><a href="https://danielportes.github.io/LFA-web/"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-lfa.svg" alt="Automata study platform" width="100%"></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/DanielPortes/Computacao_Evolucionista"><img src="assets/card-ce.svg" alt="Evolutionary computation" width="100%"></a></td>
-    <td><a href="https://doajf-app.vercel.app"><img src="assets/card-doa.svg" alt="DoaJF" width="100%"></a></td>
+    <td><a href="https://github.com/DanielPortes/Computacao_Evolucionista"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-ce.svg" alt="Evolutionary computation" width="100%"></a></td>
+    <td><a href="https://doajf-app.vercel.app"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-doa.svg" alt="DoaJF" width="100%"></a></td>
   </tr>
 </table>
 
