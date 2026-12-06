@@ -54,5 +54,5 @@ Tech Lead at TEC.SCI, leading a Go platform for real-time fleet operations.
 <br>
 
 <div align="center">
-<sub>Assets regenerate daily with GitHub Actions · <a href="https://www.linkedin.com/in/danielfportes/">LinkedIn</a></sub>
+<sub><a href="https://www.linkedin.com/in/danielfportes/">LinkedIn</a></sub>
 </div>

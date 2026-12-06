@@ -1,9 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="590" height="178" viewBox="0 0 590 178" role="img" aria-label="Automata study platform: Interactive trail, simulator and grammar tools, shipped with CI/CD and Docker.">
-  <rect x=".5" y=".5" width="589" height="177" rx="14" fill="#100e0c" stroke="#2a2723"/>
-  <rect x="0" y="28" width="4" height="48" rx="2" fill="#ff5a36"/>
-  <text x="36" y="46" style="font:500 13px Consolas,'Courier New',monospace;fill:#ff5a36;letter-spacing:2px">02</text>
-  <text x="36" y="84" style="font:400 28px Georgia,'Times New Roman',serif;fill:#f5f1e8;letter-spacing:-.3px">Automata study platform</text>
-  <text x="36" y="110" style="font:400 15px 'Segoe UI',Arial,sans-serif;fill:#a8a29e">Interactive trail, simulator and grammar tools, shipped with CI/CD and Docker.</text>
-  <rect x="36.5" y="124.5" width="64" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="68.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">React</text><rect x="110.5" y="124.5" width="104" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="162.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">TypeScript</text><rect x="224.5" y="124.5" width="72" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="260.5" y="142" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e">Docker</text>
-  <path d="M538 40 L554 24 M540 24 H554 V38" fill="none" stroke="#ffb08f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="316" viewBox="0 0 590 316" role="img" aria-label="Automata study platform: Interactive trail and simulator for formal languages.">
+  <defs>
+    <clipPath id="card"><rect width="590" height="316" rx="16"/></clipPath>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15120f"/><stop offset="1" stop-color="#100e0c"/></linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#ffffff" fill-opacity=".05"/></pattern>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="590" height="316" fill="#100e0c"/>
+    <rect width="590" height="166" fill="url(#fade)"/>
+    <rect width="590" height="166" fill="url(#dots)"/>
+    <g>
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a8a29e"/></marker></defs>
+    <line x1="40" y1="84" x2="81" y2="84" stroke="#a8a29e" stroke-width="1.5" marker-end="url(#ah)"/><line x1="129" y1="84" x2="241" y2="84" stroke="#a8a29e" stroke-width="1.5" marker-end="url(#ah)"/><text x="185.0" y="74" text-anchor="middle" style="font:500 13px Consolas,'Courier New',monospace;fill:#ffb08f;">a</text><line x1="289" y1="84" x2="401" y2="84" stroke="#a8a29e" stroke-width="1.5" marker-end="url(#ah)"/><text x="345.0" y="74" text-anchor="middle" style="font:500 13px Consolas,'Courier New',monospace;fill:#ffb08f;">b</text><path d="M 255 61 C 243 22, 287 22, 275 61" fill="none" stroke="#a8a29e" stroke-width="1.5" marker-end="url(#ah)"/><text x="265" y="28" text-anchor="middle" style="font:500 13px Consolas,'Courier New',monospace;fill:#ffb08f;">a</text><path d="M 425 108 C 425 150, 105 150, 105 108" fill="none" stroke="#a8a29e" stroke-width="1.5" marker-end="url(#ah)"/><text x="265.0" y="139" text-anchor="middle" style="font:500 13px Consolas,'Courier New',monospace;fill:#ffb08f;">a, b</text>
+    <circle cx="105" cy="84" r="22" fill="#15120f" stroke="#f5f1e8" stroke-width="1.6"><animate attributeName="fill" values="#15120f;#15120f;#ff5a36;#15120f;#15120f" keyTimes="0;0;0.02;0.1;1" dur="7.5s" repeatCount="indefinite"/></circle><text x="105" y="89" text-anchor="middle" style="font:500 14px Consolas,'Courier New',monospace;fill:#f5f1e8;">q0</text><circle cx="265" cy="84" r="22" fill="#15120f" stroke="#f5f1e8" stroke-width="1.6"><animate attributeName="fill" values="#15120f;#15120f;#ff5a36;#15120f;#15120f" keyTimes="0;0.2172;0.2572;0.3372;1" dur="7.5s" repeatCount="indefinite"/></circle><text x="265" y="89" text-anchor="middle" style="font:500 14px Consolas,'Courier New',monospace;fill:#f5f1e8;">q1</text><circle cx="425" cy="84" r="22" fill="#15120f" stroke="#f5f1e8" stroke-width="1.6"><animate attributeName="fill" values="#15120f;#15120f;#ff5a36;#15120f;#15120f" keyTimes="0;0.4544;0.4944;0.5744;1" dur="7.5s" repeatCount="indefinite"/></circle><circle cx="425" cy="84" r="17" fill="none" stroke="#f5f1e8" stroke-width="1.2"/><text x="425" y="89" text-anchor="middle" style="font:500 14px Consolas,'Courier New',monospace;fill:#f5f1e8;">q2</text>
+    <circle r="6.5" fill="#ffb08f"><animateMotion dur="7.5s" repeatCount="indefinite" path="M 105 84 L 425 84 C 425 150, 105 150, 105 84" calcMode="linear"/></circle>
+    <circle r="12" fill="#ff5a36" fill-opacity=".28"><animateMotion dur="7.5s" repeatCount="indefinite" path="M 105 84 L 425 84 C 425 150, 105 150, 105 84" calcMode="linear"/></circle>
+    <text x="30" y="30" style="font:500 11px Consolas,'Courier New',monospace;fill:#6b665e;letter-spacing:2px">DFA · SIMULATOR</text>
+    </g>
+    <line x1="0" y1="166" x2="590" y2="166" stroke="#2a2723"/>
+    <rect x="0" y="166" width="72" height="2" fill="#ff5a36"/>
+    <text x="36" y="196" style="font:500 13px Consolas,'Courier New',monospace;fill:#ff5a36;letter-spacing:2px">02</text>
+    <text x="36" y="236" style="font:400 30px Georgia,'Times New Roman',serif;fill:#f5f1e8;letter-spacing:-.3px">Automata study platform</text>
+    <text x="36" y="260" style="font:400 15px 'Segoe UI',Arial,sans-serif;fill:#a8a29e">Interactive trail and simulator for formal languages.</text>
+    <rect x="36.5" y="272.5" width="64" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="68.5" y="290" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e;">React</text><rect x="110.5" y="272.5" width="104" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="162.5" y="290" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e;">TypeScript</text><rect x="224.5" y="272.5" width="72" height="26" rx="13" fill="none" stroke="#3a352e"/><text x="260.5" y="290" text-anchor="middle" style="font:500 12px Consolas,'Courier New',monospace;fill:#a8a29e;">Docker</text>
+    <path d="M538 190 L554 174 M540 174 H554 V188" fill="none" stroke="#ffb08f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x=".5" y=".5" width="589" height="315" rx="15.5" fill="none" stroke="#2a2723"/>
 </svg>
