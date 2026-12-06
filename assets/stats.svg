@@ -22,28 +22,28 @@
 <text class="val" x="330" y="184" text-anchor="end">4</text>
 <text class="lbl" x="40" y="228">Followers</text>
 <text class="val" x="330" y="228" text-anchor="end">4</text>
-  <text class="lang" x="400" y="84">C#</text>
-<text class="pct" x="760" y="84" text-anchor="end">81.2%</text>
+  <text class="lang" x="400" y="84">Python</text>
+<text class="pct" x="760" y="84" text-anchor="end">45.3%</text>
 <rect x="400" y="92" width="360" height="6" rx="3" fill="#2a2723"/>
 <rect x="400" y="92" width="360" height="6" rx="3" fill="#ff5a36"/>
-<text class="lang" x="400" y="116">Python</text>
-<text class="pct" x="760" y="116" text-anchor="end">8.3%</text>
+<text class="lang" x="400" y="116">TypeScript</text>
+<text class="pct" x="760" y="116" text-anchor="end">42.9%</text>
 <rect x="400" y="124" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="124" width="37" height="6" rx="3" fill="#ff7a59"/>
-<text class="lang" x="400" y="148">TypeScript</text>
-<text class="pct" x="760" y="148" text-anchor="end">7.9%</text>
+<rect x="400" y="124" width="341" height="6" rx="3" fill="#ff7a59"/>
+<text class="lang" x="400" y="148">Java</text>
+<text class="pct" x="760" y="148" text-anchor="end">2.9%</text>
 <rect x="400" y="156" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="156" width="35" height="6" rx="3" fill="#ff9a7c"/>
+<rect x="400" y="156" width="23" height="6" rx="3" fill="#ff9a7c"/>
 <text class="lang" x="400" y="180">C++</text>
-<text class="pct" x="760" y="180" text-anchor="end">0.6%</text>
+<text class="pct" x="760" y="180" text-anchor="end">2.8%</text>
 <rect x="400" y="188" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="188" width="6" height="6" rx="3" fill="#ffb08f"/>
-<text class="lang" x="400" y="212">Java</text>
-<text class="pct" x="760" y="212" text-anchor="end">0.5%</text>
+<rect x="400" y="188" width="23" height="6" rx="3" fill="#ffb08f"/>
+<text class="lang" x="400" y="212">JavaScript</text>
+<text class="pct" x="760" y="212" text-anchor="end">2.8%</text>
 <rect x="400" y="220" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="220" width="6" height="6" rx="3" fill="#c9a08c"/>
-<text class="lang" x="400" y="244">JavaScript</text>
-<text class="pct" x="760" y="244" text-anchor="end">0.5%</text>
+<rect x="400" y="220" width="22" height="6" rx="3" fill="#c9a08c"/>
+<text class="lang" x="400" y="244">Vue</text>
+<text class="pct" x="760" y="244" text-anchor="end">1.0%</text>
 <rect x="400" y="252" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="252" width="6" height="6" rx="3" fill="#8a7f74"/>
+<rect x="400" y="252" width="8" height="6" rx="3" fill="#8a7f74"/>
 </svg>

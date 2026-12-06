@@ -12,7 +12,7 @@ from pathlib import Path
 
 USER = os.environ.get("GITHUB_USER", "DanielPortes")
 TOKEN = os.environ["GITHUB_TOKEN"]
-EXCLUDE_REPOS = {"MyGwentGame"}  # game project: keeps the language card focused on professional stacks
+EXCLUDE_REPOS = {"MyGwentGame", "Shooter"}  # game project: keeps the language card focused on professional stacks
 EXCLUDE_LANGS = {"Jupyter Notebook", "HTML", "CSS", "TeX", "BibTeX Style", "Makefile", "Dockerfile"}  # notebooks/markup distort the ranking
 OUT = Path(__file__).resolve().parent.parent / "assets" / "stats.svg"
 
