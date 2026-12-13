@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" role="img" aria-label="GitHub stats for DanielPortes">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0f"/><stop offset="1" stop-color="#14110f"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5a36"/><stop offset="1" stop-color="#ffb08f"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d5eeff"/><stop offset="1" stop-color="#e5e0ff"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2348b9"/><stop offset="1" stop-color="#006a79"/></linearGradient>
     <style>
       .h { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: url(#accent); }
-      .lbl { font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #a8a29e; }
-      .val { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #f5f1e8; }
-      .lang { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #e8e4dc; }
-      .pct { font: 500 13px Consolas, 'Courier New', monospace; fill: #a8a29e; }
+      .lbl { font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #263e6a; }
+      .val { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #091c46; }
+      .lang { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #13275c; }
+      .pct { font: 500 13px Consolas, 'Courier New', monospace; fill: #263e6a; }
     </style>
   </defs>
   <rect width="800" height="290" rx="18" fill="url(#bg)"/>
   <text class="h" x="40" y="46">Numbers</text>
   <text class="h" x="400" y="46">Languages · public repos</text>
-  <line x1="372" y1="30" x2="372" y2="260" stroke="#3a352e" stroke-width="1"/>
+  <line x1="372" y1="30" x2="372" y2="260" stroke="#a7b8df" stroke-width="1"/>
   <text class="lbl" x="40" y="96">Contributions (12 mo)</text>
 <text class="val" x="330" y="96" text-anchor="end">5,192</text>
 <text class="lbl" x="40" y="140">Public repositories</text>
@@ -24,26 +24,26 @@
 <text class="val" x="330" y="228" text-anchor="end">4</text>
   <text class="lang" x="400" y="84">Python</text>
 <text class="pct" x="760" y="84" text-anchor="end">45.5%</text>
-<rect x="400" y="92" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="92" width="360" height="6" rx="3" fill="#ff5a36"/>
+<rect x="400" y="92" width="360" height="6" rx="3" fill="#c1cdef"/>
+<rect x="400" y="92" width="360" height="6" rx="3" fill="#2348b9"/>
 <text class="lang" x="400" y="116">TypeScript</text>
 <text class="pct" x="760" y="116" text-anchor="end">42.7%</text>
-<rect x="400" y="124" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="124" width="338" height="6" rx="3" fill="#ff7a59"/>
+<rect x="400" y="124" width="360" height="6" rx="3" fill="#c1cdef"/>
+<rect x="400" y="124" width="338" height="6" rx="3" fill="#6443c4"/>
 <text class="lang" x="400" y="148">Java</text>
 <text class="pct" x="760" y="148" text-anchor="end">2.9%</text>
-<rect x="400" y="156" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="156" width="23" height="6" rx="3" fill="#ff9a7c"/>
+<rect x="400" y="156" width="360" height="6" rx="3" fill="#c1cdef"/>
+<rect x="400" y="156" width="23" height="6" rx="3" fill="#037a88"/>
 <text class="lang" x="400" y="180">JavaScript</text>
 <text class="pct" x="760" y="180" text-anchor="end">2.9%</text>
-<rect x="400" y="188" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="188" width="23" height="6" rx="3" fill="#ffb08f"/>
+<rect x="400" y="188" width="360" height="6" rx="3" fill="#c1cdef"/>
+<rect x="400" y="188" width="23" height="6" rx="3" fill="#006a79"/>
 <text class="lang" x="400" y="212">C++</text>
 <text class="pct" x="760" y="212" text-anchor="end">2.8%</text>
-<rect x="400" y="220" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="220" width="22" height="6" rx="3" fill="#c9a08c"/>
+<rect x="400" y="220" width="360" height="6" rx="3" fill="#c1cdef"/>
+<rect x="400" y="220" width="22" height="6" rx="3" fill="#3554a7"/>
 <text class="lang" x="400" y="244">Vue</text>
 <text class="pct" x="760" y="244" text-anchor="end">1.0%</text>
-<rect x="400" y="252" width="360" height="6" rx="3" fill="#2a2723"/>
-<rect x="400" y="252" width="8" height="6" rx="3" fill="#8a7f74"/>
+<rect x="400" y="252" width="360" height="6" rx="3" fill="#c1cdef"/>
+<rect x="400" y="252" width="8" height="6" rx="3" fill="#7151b5"/>
 </svg>

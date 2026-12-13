@@ -2,23 +2,28 @@
   <title id="name">Daniel Fagundes</title>
   <desc id="role">Senior Software Engineer</desc>
   <defs>
-    <linearGradient id="copper" x2="0.8" y2="1">
-      <stop stop-color="#ffb994"/>
-      <stop offset=".28" stop-color="#ff5731"/>
-      <stop offset=".54" stop-color="#ff5025"/>
-      <stop offset=".8" stop-color="#ffd7b5"/>
-      <stop offset="1" stop-color="#ff5b38"/>
+    <linearGradient id="spectrum" x2=".88" y2="1">
+      <stop stop-color="#3923b4"/>
+      <stop offset=".27" stop-color="#6244ed"/>
+      <stop offset=".54" stop-color="#154cda"/>
+      <stop offset=".8" stop-color="#007f95"/>
+      <stop offset="1" stop-color="#005e94"/>
     </linearGradient>
-    <radialGradient id="light" cx="74%" cy="48%" r="54%">
-      <stop stop-color="#331711"/>
-      <stop offset=".64" stop-color="#130f11"/>
-      <stop offset="1" stop-color="#0a0a0f"/>
+    <linearGradient id="sky" x2=".94" y2=".45">
+      <stop stop-color="#9bddff"/>
+      <stop offset=".46" stop-color="#c6e6ff"/>
+      <stop offset=".82" stop-color="#c8beff"/>
+      <stop offset="1" stop-color="#dcceff"/>
+    </linearGradient>
+    <radialGradient id="tide" cx="75%" cy="108%" r="56%" gradientTransform="translate(0 -1.08) scale(1 2)">
+      <stop stop-color="#56f0d7"/>
+      <stop offset="1" stop-color="#6fffe8" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r=".9" fill="#ebd6bf" opacity=".23"/>
+      <circle cx="10" cy="10" r=".9" fill="#284184" opacity=".23"/>
     </pattern>
     <clipPath id="frame"><rect width="1000" height="316" rx="18"/></clipPath>
-    <rect id="orbit" x="-110" y="-110" width="220" height="220" rx="36" fill="none" stroke="url(#copper)" stroke-width="1.65"/>
+    <rect id="orbit" x="-110" y="-110" width="220" height="220" rx="36" fill="none" stroke="url(#spectrum)" stroke-width="1.65"/>
     <style>
       @media (prefers-reduced-motion: no-preference) {
         #wave { animation: drift 12s ease-in-out infinite alternate; transform-origin: 730px 158px }
@@ -31,7 +36,8 @@
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1000" height="316" fill="url(#light)"/>
+    <rect width="1000" height="316" fill="url(#sky)"/>
+    <rect width="1000" height="316" fill="url(#tide)"/>
     <rect x="435" width="565" height="316" fill="url(#dots)"/>
     <g id="wave">
     <use xlink:href="#orbit" transform="translate(561.0 169.7) scale(.82 .92) rotate(15.0) scale(0.753)" opacity="0.40"/>
@@ -107,11 +113,11 @@
     <use xlink:href="#orbit" transform="translate(854.8 167.3) scale(.82 .92) rotate(-116.4) scale(1.009)" opacity="0.99"/>
     <use xlink:href="#orbit" transform="translate(859.0 169.7) scale(.82 .92) rotate(-117.0) scale(1.013)" opacity="1.00"/>
     </g>
-    <g fill="#fff4e5" font-family="Georgia, 'Times New Roman', serif" font-size="96" letter-spacing="-4">
+    <g fill="#0b1945" font-family="Georgia, 'Times New Roman', serif" font-size="96" letter-spacing="-4">
       <text x="44" y="111">Daniel</text>
-      <text x="44" y="203">Fagundes<tspan fill="#ff603e">.</tspan></text>
+      <text x="44" y="203">Fagundes<tspan fill="#4940cd">.</tspan></text>
     </g>
-    <path id="dash" d="M50 263h35" stroke="#ff603e" stroke-width="4"/>
-    <text id="position" x="99" y="271" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="500" fill="#ffe2cd">Senior Software Engineer</text>
+    <path id="dash" d="M50 263h35" stroke="#4940cd" stroke-width="4"/>
+    <text id="position" x="99" y="271" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="500" fill="#122960">Senior Software Engineer</text>
   </g>
 </svg>

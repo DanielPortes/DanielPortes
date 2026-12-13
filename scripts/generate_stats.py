@@ -16,7 +16,7 @@ EXCLUDE_REPOS = {"MyGwentGame", "Shooter"}  # game project: keeps the language c
 EXCLUDE_LANGS = {"Jupyter Notebook", "HTML", "CSS", "TeX", "BibTeX Style", "Makefile", "Dockerfile"}  # notebooks/markup distort the ranking
 OUT = Path(__file__).resolve().parent.parent / "assets" / "stats.svg"
 
-RANK_COLORS = ["#ff5a36", "#ff7a59", "#ff9a7c", "#ffb08f", "#c9a08c", "#8a7f74"]  # warm palette, ranked
+RANK_COLORS = ["#2348b9", "#6443c4", "#037a88", "#006a79", "#3554a7", "#7151b5"]  # cool palette, ranked
 _UNUSED_LANG_COLORS = {
     "Python": "#3572A5", "Go": "#00ADD8", "TypeScript": "#3178c6", "JavaScript": "#f1e05a",
     "C#": "#178600", "C": "#8a8a8a", "C++": "#f34b7d", "HTML": "#e34c26", "CSS": "#663399",
@@ -84,25 +84,25 @@ def main():
         color = RANK_COLORS[min(i, len(RANK_COLORS) - 1)]
         bars.append(f'<text class="lang" x="400" y="{y}">{escape(lang)}</text>')
         bars.append(f'<text class="pct" x="760" y="{y}" text-anchor="end">{pct:.1f}%</text>')
-        bars.append(f'<rect x="400" y="{y + 8}" width="360" height="6" rx="3" fill="#2a2723"/>')
+        bars.append(f'<rect x="400" y="{y + 8}" width="360" height="6" rx="3" fill="#c1cdef"/>')
         bars.append(f'<rect x="400" y="{y + 8}" width="{width:.0f}" height="6" rx="3" fill="{color}"/>')
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" role="img" aria-label="GitHub stats for {USER}">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0a0f"/><stop offset="1" stop-color="#14110f"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff5a36"/><stop offset="1" stop-color="#ffb08f"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d5eeff"/><stop offset="1" stop-color="#e5e0ff"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2348b9"/><stop offset="1" stop-color="#006a79"/></linearGradient>
     <style>
       .h {{ font: 700 18px 'Segoe UI', Arial, sans-serif; fill: url(#accent); }}
-      .lbl {{ font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #a8a29e; }}
-      .val {{ font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #f5f1e8; }}
-      .lang {{ font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #e8e4dc; }}
-      .pct {{ font: 500 13px Consolas, 'Courier New', monospace; fill: #a8a29e; }}
+      .lbl {{ font: 500 16px 'Segoe UI', Arial, sans-serif; fill: #263e6a; }}
+      .val {{ font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #091c46; }}
+      .lang {{ font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #13275c; }}
+      .pct {{ font: 500 13px Consolas, 'Courier New', monospace; fill: #263e6a; }}
     </style>
   </defs>
   <rect width="800" height="290" rx="18" fill="url(#bg)"/>
   <text class="h" x="40" y="46">Numbers</text>
   <text class="h" x="400" y="46">Languages · public repos</text>
-  <line x1="372" y1="30" x2="372" y2="260" stroke="#3a352e" stroke-width="1"/>
+  <line x1="372" y1="30" x2="372" y2="260" stroke="#a7b8df" stroke-width="1"/>
   {chr(10).join(rows)}
   {chr(10).join(bars)}
 </svg>

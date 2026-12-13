@@ -31,12 +31,13 @@ BASE_DT = 0.095
 BASE_LEN, MAX_LEN = 4, 26
 MAX_SNAKES, MAX_TIME = 11, 42.0
 
-INK, PAPER, RED, PEACH, BRICK = "#0a0a0f", "#f5f1e8", "#ff5a36", "#ffb08f", "#d9482a"
-EMPTY = "#1c1a17"
-LEVEL_COLOR = {"NONE": EMPTY, "FIRST_QUARTILE": "#552218", "SECOND_QUARTILE": "#a83a22",
-               "THIRD_QUARTILE": "#ff5a36", "FOURTH_QUARTILE": "#ffb08f"}
+BACKGROUND, INK = "#e1edff", "#0b1945"
+BLUE, VIOLET, TEAL = "#154cc3", "#6540cf", "#007b80"
+EMPTY = "#c7d8f3"
+LEVEL_COLOR = {"NONE": EMPTY, "FIRST_QUARTILE": "#7fcbdc", "SECOND_QUARTILE": "#429bc5",
+               "THIRD_QUARTILE": "#3364c4", "FOURTH_QUARTILE": "#312888"}
 LEVEL_WEIGHT = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
-SNAKE_COLORS = [RED, PEACH, PAPER, BRICK]
+SNAKE_COLORS = [BLUE, VIOLET, INK, TEAL]
 
 
 def fetch():
@@ -238,7 +239,7 @@ def main():
             gone = a_at(s, n - 1 + k) + 0.05
             size = SIZE + 1 if k == 0 else max(SIZE - 0.14 * k, 7.5)
             half = size / 2
-            fill = lerp(s.color, "#2a120c", min(k / MAX_LEN, 1) * 0.75) if k else lerp(s.color, "#ffffff", 0.18)
+            fill = lerp(s.color, "#122856", min(k / MAX_LEN, 1) * 0.75) if k else lerp(s.color, "#ffffff", 0.18)
             ok = ";".join(fmt(v) for v in (0, appear / CYCLE, (appear + 0.03) / CYCLE, gone / CYCLE, (gone + 0.15) / CYCLE, 1))
             segs.append(
                 f'<rect x="{-half:.1f}" y="{-half:.1f}" width="{size:.1f}" height="{size:.1f}" rx="{4 if k == 0 else 3}" fill="{fill}" opacity="0">'
@@ -261,19 +262,19 @@ def main():
             ks = ";".join(fmt(v) for v in (0, te / CYCLE, (te + 0.07) / CYCLE, (te + 0.5) / CYCLE, rg0 / CYCLE, (rg0 + 0.5) / CYCLE, 1))
             cells.append(
                 f'<rect x="{x}" y="{y}" width="{SIZE}" height="{SIZE}" rx="3" fill="{col}">'
-                f'<animate attributeName="fill" values="{col};{col};{PEACH};{EMPTY};{EMPTY};{col};{col}" keyTimes="{ks}" dur="{CYCLE}s" repeatCount="indefinite"/></rect>')
+                f'<animate attributeName="fill" values="{col};{col};#39f5da;{EMPTY};{EMPTY};{col};{col}" keyTimes="{ks}" dur="{CYCLE}s" repeatCount="indefinite"/></rect>')
 
     total = cal["totalContributions"]
     label_x = PAD_X + 24 + len(f"{total:,}") * 13 + 150
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Animated contribution graph: snakes are born, hunt and grow as they eat {total:,} contributions from the last year.">
   <defs>{"".join(defs)}</defs>
-  <rect width="{width}" height="{height}" rx="18" fill="{INK}"/>
-  <text x="{PAD_X}" y="34" style="font:400 22px Georgia,'Times New Roman',serif;fill:{PAPER}">{total:,} contributions</text>
-  <text x="{label_x}" y="34" style="font:500 13px Consolas,'Courier New',monospace;fill:#6b665e;letter-spacing:2px">LAST 12 MONTHS</text>
+  <rect width="{width}" height="{height}" rx="18" fill="{BACKGROUND}"/>
+  <text x="{PAD_X}" y="34" style="font:400 22px Georgia,'Times New Roman',serif;fill:{INK}">{total:,} contributions</text>
+  <text x="{label_x}" y="34" style="font:500 13px Consolas,'Courier New',monospace;fill:#344b76;letter-spacing:2px">LAST 12 MONTHS</text>
   <g>{"".join(cells)}</g>
   {"".join(rings)}
   {"".join(bodies)}
-  <g transform="translate({width - PAD_X - 150} {height - 30})" style="font:500 11px Consolas,'Courier New',monospace;fill:#6b665e">
+  <g transform="translate({width - PAD_X - 150} {height - 30})" style="font:500 11px Consolas,'Courier New',monospace;fill:#344b76">
     <text x="-34" y="9">less</text>
     <rect x="0" y="0" width="12" height="12" rx="3" fill="{LEVEL_COLOR['NONE']}"/><rect x="18" y="0" width="12" height="12" rx="3" fill="{LEVEL_COLOR['FIRST_QUARTILE']}"/><rect x="36" y="0" width="12" height="12" rx="3" fill="{LEVEL_COLOR['SECOND_QUARTILE']}"/><rect x="54" y="0" width="12" height="12" rx="3" fill="{LEVEL_COLOR['THIRD_QUARTILE']}"/><rect x="72" y="0" width="12" height="12" rx="3" fill="{LEVEL_COLOR['FOURTH_QUARTILE']}"/>
     <text x="94" y="9">more</text>
