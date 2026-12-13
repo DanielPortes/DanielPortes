@@ -1,58 +1,67 @@
-<div align="center">
+<img src="assets/signal.svg" width="100%" alt="Daniel Fagundes · Senior Software Engineer">
 
-<img src="assets/banner.svg" alt="Daniel Fagundes, Senior Software Engineer. Generative artwork inspired by Vera Molnár: a grid of squares moves from disorder to order." width="100%">
+I've spent **7+ years** building backends and distributed systems. As **Tech Lead at TEC.SCI**, I work on a platform that lets operators monitor and control fleets in real time.
 
-<br>
+I led the migration from a legacy Python backend to **Go**. Our team also cut daytime motor commands by **up to 14.26%**.
 
-<a href="https://www.linkedin.com/in/danielfportes/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-danielfportes-ff5a36?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0f"></a>
-<img alt="Open to senior backend and platform roles" src="https://img.shields.io/badge/open%20to-senior%20backend%20%2F%20platform-f5f1e8?style=for-the-badge&labelColor=0a0a0f">
+`Go` `Python` `C#` `TypeScript` · `PostgreSQL` `TimescaleDB` `Redis` · `RabbitMQ` `Docker`
 
-<br><br>
+**Open to senior backend and platform roles** · Remote or on-site · [Connect on LinkedIn](https://www.linkedin.com/in/danielfportes/)
 
-<img src="assets/terminal.svg" alt="Animated terminal: whoami, stack, recent highlights and availability." width="100%">
+<details>
+<summary><strong>How the fleet platform works</strong></summary>
 
-<br>
+- **Runtime** — Go services process fleet telemetry and commands. RabbitMQ carries messages between services, and WebSockets push updates to dashboards.
+- **Data** — PostgreSQL, TimescaleDB and Redis support the platform. I work on indexing, retention policies and cursor pagination.
+- **Delivery** — I run integration tests and Go's race detector in CI, deploy Docker containers with GitHub Actions and monitor services with Prometheus and Grafana.
 
-Senior engineer with 7+ years building backend and platform systems in production.<br>
-Tech Lead at TEC.SCI, leading a Go platform for real-time fleet operations.
+<img src="assets/architecture.svg" width="100%" alt="From integration tests and deployment to fleet messaging, Go services, storage and monitoring">
 
-</div>
+</details>
 
-<br>
-
-<img src="assets/h-stack.svg" alt="01 Stack" width="100%">
-<img src="assets/stack.svg" alt="Stack: Go, Python, C#, TypeScript, PostgreSQL, TimescaleDB, Redis, RabbitMQ, Docker, GitHub Actions, Prometheus, Grafana, PyTorch, MLflow" width="100%">
-
-<br>
-
-<img src="assets/h-build.svg" alt="02 How I build" width="100%">
-<img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/architecture.svg" alt="Real-time platform architecture: devices and edge, messaging, Go platform, PostgreSQL/TimescaleDB and Redis, web and APIs." width="100%">
-
-<br>
-
-<img src="assets/h-work.svg" alt="03 Selected work" width="100%">
+## Selected projects
 
 <table>
   <tr>
-    <td><a href="https://github.com/DanielPortes/TCC"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-tcc.svg" alt="PM2.5 forecasting" width="100%"></a></td>
-    <td><a href="https://danielportes.github.io/LFA-web/"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-lfa.svg" alt="Automata study platform" width="100%"></a></td>
+    <td width="21%" align="center"><a href="https://github.com/DanielPortes/TCC"><img src="assets/forecast.svg" width="144" alt="PM2.5 forecasting repository"></a></td>
+    <td>
+      <strong><a href="https://github.com/DanielPortes/TCC">Air quality forecasting</a></strong> · Python, PyTorch, XGBoost<br>
+      My UFJF thesis compares LSTM, Seq2Seq and XGBoost for 24-hour PM2.5 forecasts using 48 hours of observations.<br>
+      <a href="https://github.com/DanielPortes/TCC/blob/master/docs/PROTOCOLO_EXPERIMENTAL.md">Methodology</a> · <a href="https://github.com/DanielPortes/TCC/blob/master/tests/test_data_leakage.py">Leakage tests</a>
+    </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/DanielPortes/Computacao_Evolucionista"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-ce.svg" alt="Evolutionary computation" width="100%"></a></td>
-    <td><a href="https://doajf-app.vercel.app"><img src="https://raw.githubusercontent.com/DanielPortes/DanielPortes/882d882/assets/card-doa.svg" alt="DoaJF" width="100%"></a></td>
+    <td width="21%" align="center"><a href="https://github.com/DanielPortes/LFA-web"><img src="assets/automata.svg" width="144" alt="LFA Web repository"></a></td>
+    <td>
+      <strong><a href="https://github.com/DanielPortes/LFA-web">LFA Web</a></strong> · TypeScript, React<br>
+      Trace an automaton that accepts strings with an even number of ones. Try <code>101</code> and <code>111</code>.<br>
+      <a href="https://danielportes.github.io/LFA-web/?automaton=eyJ0aXBvIjoiQUZEIiwiZXN0YWRvcyI6W3siaWQiOiJxMCIsIngiOjIzMCwieSI6MjIwLCJpc0ZpbmFsIjp0cnVlLCJpc0luaWNpYWwiOnRydWUsImxhYmVsIjoicTAifSx7ImlkIjoicTEiLCJ4Ijo0NTAsInkiOjIyMCwiaXNGaW5hbCI6ZmFsc2UsImlzSW5pY2lhbCI6ZmFsc2UsImxhYmVsIjoicTEifV0sInRyYW5zaWNvZXMiOlt7ImlkIjoidDAiLCJkZSI6InEwIiwicGFyYSI6InEwIiwic2ltYm9sbyI6IjAiLCJjdXJ2YXR1cmEiOjB9LHsiaWQiOiJ0MSIsImRlIjoicTAiLCJwYXJhIjoicTEiLCJzaW1ib2xvIjoiMSIsImN1cnZhdHVyYSI6NDV9LHsiaWQiOiJ0MiIsImRlIjoicTEiLCJwYXJhIjoicTEiLCJzaW1ib2xvIjoiMCIsImN1cnZhdHVyYSI6MH0seyJpZCI6InQzIiwiZGUiOiJxMSIsInBhcmEiOiJxMCIsInNpbWJvbG8iOiIxIiwiY3VydmF0dXJhIjo0NX1dfQ">Run the example</a> · <a href="https://danielportes.github.io/LFA-web/?tab=gramatica">Grammar lab</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="21%" align="center"><a href="https://github.com/DanielPortes/Computacao_Evolucionista"><img src="assets/route.svg" width="144" alt="Optimization toolkit repository"></a></td>
+    <td>
+      <strong><a href="https://github.com/DanielPortes/Computacao_Evolucionista">Evolutionary computation</a></strong> · Python, uv, pytest<br>
+      A genetic algorithm and an ant colony compete to find the shortest tour of 52 locations in Berlin.<br>
+      <a href="https://github.com/DanielPortes/Computacao_Evolucionista/tree/master/src/ce/ex03_tsp">Compare solvers</a> · <a href="https://github.com/DanielPortes/Computacao_Evolucionista/blob/master/data/raw/tsp/berlin52.tsp">Route data</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="21%" align="center"><a href="https://github.com/DanielPortes/doajf-app"><img src="assets/donation.svg" width="144" alt="DoaJF repository"></a></td>
+    <td>
+      <strong><a href="https://github.com/DanielPortes/doajf-app">DoaJF</a></strong> · React, Supabase, Tailwind CSS<br>
+      Donors pledge food baskets and social workers track each delivery. Built at UFJF for Juiz de Fora.<br>
+      <a href="https://doajf-app.vercel.app/">View the app</a>
+    </td>
   </tr>
 </table>
 
-<div align="center"><sub>Most of my professional work lives in private repositories.</sub></div>
+<details>
+<summary><strong>Contributions and languages</strong></summary>
 
-<br>
+Most of my professional work is private. The language chart reflects code in selected public repositories.
 
-<img src="assets/h-activity.svg" alt="04 Activity" width="100%">
-<img src="assets/snake.svg" alt="Animated contribution graph: three snakes grow as they eat the last year of contributions." width="100%">
-<img src="assets/stats.svg" alt="GitHub numbers and top languages" width="100%">
+<img src="assets/snake.svg" width="100%" alt="Animated contribution calendar for the last 12 months">
+<img src="assets/stats.svg" width="100%" alt="Contribution count and language distribution across selected public repositories">
 
-<br>
-
-<div align="center">
-<sub><a href="https://www.linkedin.com/in/danielfportes/">LinkedIn</a></sub>
-</div>
+</details>
